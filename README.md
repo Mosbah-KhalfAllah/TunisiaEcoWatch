@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📡 TunisiaEcoWatch
 
 > Système intelligent de surveillance et de prédiction économique pour la Tunisie, propulsé par l'IA.
@@ -148,3 +149,6 @@ TunisiaEcoWatch/
 3. Commitez : `git commit -m "feat: description"`
 4. Pushez : `git push origin feature/ma-fonctionnalite`
 5. Ouvrez une Pull Request
+=======
+# TunisiaEcoWatch
+>>>>>>> c9f10d2ca2ae95be847deb6793c0fc41c4c057c5
