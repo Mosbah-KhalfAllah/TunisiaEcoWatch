@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# 📡 TunisiaEcoWatch
+e# 📡 TunisiaEcoWatch
 
 > Système intelligent de surveillance et de prédiction économique pour la Tunisie, propulsé par l'IA.
 
@@ -23,7 +22,7 @@ TunisiaEcoWatch agrège en temps réel des données macroéconomiques (taux de c
 |--------|-------------|
 | **Backend** | Python 3.11, Django 4.2, Django REST Framework |
 | **Frontend** | Next.js 14, TypeScript, Tailwind CSS, Recharts |
-| **IA / ML** | Prophet (Meta), HuggingFace Transformers, scikit-learn |
+| **IA / ML** | Prophet (Meta), HuggingFace Transformers |
 | **Données** | yfinance, World Bank API, NewsAPI, pytrends |
 | **State** | TanStack Query v5, Axios |
 
@@ -112,8 +111,8 @@ TunisiaEcoWatch/
 
 | Modèle | Usage |
 |--------|-------|
-| [Prophet (Meta)](https://facebook.github.io/prophet/) | Prédiction de séries temporelles économiques |
-| [cardiffnlp/twitter-xlm-roberta-base-sentiment](https://huggingface.co/cardiffnlp/twitter-xlm-roberta-base-sentiment) | Analyse de sentiment multilingue (FR/AR/EN) |
+| [Prophet (Meta)](https://facebook.github.io/prophet/) | Prédiction de séries temporelles économiques (fallback : régression linéaire) |
+| [cardiffnlp/twitter-xlm-roberta-base-sentiment](https://huggingface.co/cardiffnlp/twitter-xlm-roberta-base-sentiment) | Analyse de sentiment multilingue FR/AR/EN (fallback : mots-clés) |
 | Corrélation Engine (custom) | Détection de patterns & génération d'alertes |
 
 ---
@@ -152,3 +151,4 @@ TunisiaEcoWatch/
 =======
 # TunisiaEcoWatch
 >>>>>>> c9f10d2ca2ae95be847deb6793c0fc41c4c057c5
+"# -TunisiaEcoWatch" 
